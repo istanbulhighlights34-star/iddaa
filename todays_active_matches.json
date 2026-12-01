@@ -1,23 +1,23 @@
 [
   {
-    "home": "ANKARA KEÇİÖRENGÜCÜ",
-    "away": "KAYSERİSPOR",
+    "home": "DAEGU FC",
+    "away": "HWASEONG FC 1",
     "tag": "🏰 Ana Kale (MBS 1)",
-    "target": "3.5 Alt (1,35)",
-    "saat": "19:00C"
+    "target": "3.5 Alt (1,31)",
+    "saat": "13:00C"
   },
   {
-    "home": "TOULOUSE",
-    "away": "1 RENNES",
-    "tag": "🏰 Ana Kale (MBS 1)",
-    "target": "3.5 Alt (1,35)",
-    "saat": "19:15C"
-  },
-  {
-    "home": "FC KOPER",
-    "away": "NK CELJE",
+    "home": "SLOVAN LİBEREC",
+    "away": "BANİK OSTRAVA 1",
     "tag": "🏰 Ana Kale (MBS 3)",
-    "target": "3.5 Alt (1,32)",
-    "saat": "19:30C"
+    "target": "3.5 Alt (1,28)",
+    "saat": "20:00C"
+  },
+  {
+    "home": "BENFİCA B",
+    "away": "AVS FUTEBOL SAD 1",
+    "tag": "🏰 Ana Kale (MBS 3)",
+    "target": "3.5 Alt (1,33)",
+    "saat": "21:00C"
   }
 ]
