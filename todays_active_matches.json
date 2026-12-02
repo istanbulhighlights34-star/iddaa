@@ -1,23 +1,23 @@
 [
   {
-    "home": "DAEGU FC",
-    "away": "HWASEONG FC 1",
-    "tag": "🏰 Ana Kale (MBS 1)",
-    "target": "3.5 Alt (1,31)",
-    "saat": "13:00C"
-  },
-  {
-    "home": "SLOVAN LİBEREC",
-    "away": "BANİK OSTRAVA 1",
+    "home": "RİJEKA",
+    "away": "DİNAMO ZAGREB",
     "tag": "🏰 Ana Kale (MBS 3)",
-    "target": "3.5 Alt (1,28)",
+    "target": "3.5 Alt (1,23)",
     "saat": "20:00C"
   },
   {
-    "home": "BENFİCA B",
-    "away": "AVS FUTEBOL SAD 1",
-    "tag": "🏰 Ana Kale (MBS 3)",
-    "target": "3.5 Alt (1,33)",
+    "home": "VARBERGS",
+    "away": "ORGRYTE 1",
+    "tag": "🏰 Ana Kale (MBS 1)",
+    "target": "3.5 Alt (1,34)",
     "saat": "21:00C"
+  },
+  {
+    "home": "ST JOHNSTONE",
+    "away": "ST MİRREN 1",
+    "tag": "🏰 Ana Kale (MBS 2)",
+    "target": "3.5 Alt (1,34)",
+    "saat": "22:45C"
   }
 ]
