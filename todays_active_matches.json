@@ -1,1 +1,23 @@
-[]
+[
+  {
+    "home": "NEOM SC",
+    "away": "AL KHLOOD 1",
+    "tag": "🏰 Ana Kale (MBS 2)",
+    "target": "3.5 Alt (1,26)",
+    "saat": "15:40C"
+  },
+  {
+    "home": "AJMAN CLUB",
+    "away": "DUBAİ UNİTED 1",
+    "tag": "🏰 Ana Kale (MBS 2)",
+    "target": "3.5 Alt (1,28)",
+    "saat": "15:45C"
+  },
+  {
+    "home": "AL-NASR SC",
+    "away": "AL SALİBİKHAET 1",
+    "tag": "🏰 Ana Kale (MBS 3)",
+    "target": "3.5 Alt (1,20)",
+    "saat": "17:20"
+  }
+]
