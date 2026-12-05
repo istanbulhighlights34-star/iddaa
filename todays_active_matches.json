@@ -1,23 +1,23 @@
 [
   {
-    "home": "AL-RİFAA",
-    "away": "AL HİDD 1",
-    "tag": "🏰 Ana Kale (MBS 3)",
+    "home": "HARTBERG",
+    "away": "GRAZER AK 1",
+    "tag": "🏰 Ana Kale (MBS 1)",
     "target": "3.5 Alt (1,32)",
-    "saat": "18:00C"
-  },
-  {
-    "home": "FK PARDUBİCE",
-    "away": "SLAVİA PRAG",
-    "tag": "🏰 Ana Kale (MBS 3)",
-    "target": "3.5 Alt (1,28)",
     "saat": "19:00C"
   },
   {
-    "home": "AL QADSİA",
-    "away": "KAZMA SC 1",
-    "tag": "🏰 Ana Kale (MBS 3)",
+    "home": "MAMEL SUNDOW",
+    "away": "POLOKWANE 1",
+    "tag": "🏰 Ana Kale (MBS 2)",
+    "target": "3.5 Alt (1,22)",
+    "saat": "19:00C"
+  },
+  {
+    "home": "LİLLE",
+    "away": "AJ AUXERRE 1",
+    "tag": "🏰 Ana Kale (MBS 1)",
     "target": "3.5 Alt (1,21)",
-    "saat": "19:35C"
+    "saat": "19:15C"
   }
 ]
