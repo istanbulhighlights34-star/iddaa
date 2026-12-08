@@ -1,33 +1,47 @@
-⚽ <b>KİNETİK GOL ALGORİTMASI 3.0 (KGA) - 360° ÇOK YÖNLÜ BÜLTEN RAPORU</b>
-📅 <b>Tarih:</b> 06.12.2026 Pazar
-⚡ <b>Model:</b> KGA 3.0 (3.5 Alt Ana Kale & 360° Handikap Radarı)
+🎯 <b>KİNETİK GOL ALGORİTMASI 3.0 (KGA) GÜNLÜK RAPOR</b>
+📅 <b>Tarih:</b> 08.12.2026 Salı
+💼 <b>Kasa Yönetimi:</b> 1.000 TL Kasa Dağılımı
+
 ━━━━━━━━━━━━━━━━━━━━
-
 🏰 <b>1. KUPON: "ANA KALE" (3.5 ALT GÜVENCE KOMBİNİ)</b>
-<i>Kural: 10 farklı skorda (0-0 dan 2-1 e) firesiz kazandırır. İddaa MBS 3 kuralına %100 uyumludur.</i>
-• <b>1. Maç (MBS 3):</b> VADO FC - MONTEROSİ TUSCİA (İTSC - 19:30C) ➔ <b>3.5 ALT (1,20)</b>
-• <b>2. Maç (MBS 1):</b> TOTTENHAM - ARSENAL (İNP - 19:30C) ➔ <b>3.5 ALT (1,21)</b>
-• <b>3. Maç (MBS 3):</b> CP CACERENO SAD - REAL UNİON DE IRUN 1 (İSPP - 20:15) ➔ <b>3.5 ALT (1,20)</b>
-🎯 <b>Toplam Kupon Oranı:</b> <b>1.74</b>
-💰 <b>Yatırım Payı (%50):</b> <b>500 TL</b> (Kasanın Sarsılmaz Taşıyıcısı)
+💰 <b>Önerilen Tutar:</b> 500 TL (%50)
+🎯 <b>Hedef Aralık:</b> 1.85 – 2.15 Toplam Oran
 
+⏰ <b>14:00</b> | POLK (MBS: 3)
+⚽ <b>Siarka Tarnobrzeg - Stal Rzeszow</b>
+🎯 <b>Tercih:</b> 3.5 ALT
+📊 <b>Oran:</b> 1.34
+
+⏰ <b>16:30</b> | AVU2 (MBS: 3)
+⚽ <b>Floridsdorfer - ASK Voitsberg</b>
+🎯 <b>Tercih:</b> 3.5 ALT
+📊 <b>Oran:</b> 1.28
+
+⏰ <b>19:15</b> | İTSB (MBS: 1)
+⚽ <b>Ascoli - Juve Stabia</b>
+🎯 <b>Tercih:</b> 3.5 ALT
+📊 <b>Oran:</b> 1.27
+
+📈 <b>Toplam Oran:</b> 2.18
+💡 <i>Analiz Notu: Defansif hat derinliği yüksek, tempo baskısı düşük ve xG kısırlığı verilerle sabit 3 karşılaşma kronolojik sırayla güvenceye alınmıştır.</i>
 ━━━━━━━━━━━━━━━━━━━━
 
 ⚡ <b>2. KUPON: 360° BÜYÜK MAÇ & HANDİKAP RADARI</b>
-🏟️ <b>Maç:</b> TROMSO IL - IK START 1 (NORV - 19:00C) [MBS 1 - TEK MAÇ OYNANABİLİR]
-🎯 <b>Öneri:</b> Handikaplı Maç Sonucu <b>H1 (2.16)</b> (Net Galibiyet / En Az 2 Fark)
-🔍 <i>Teşhis:</i> Favori takımın kalite farkı ve tempolu hücum gücü ile handikap barajını aşması bekleniyor.
-💰 <b>Yatırım Payı (%30):</b> <b>300 TL</b> (Değerli Çarpan Hedefi)
+💰 <b>Ayrılan Bütçe:</b> 300 TL (%30)
+🛡️ <b>DURUM:</b> <b>PAS GEÇİLDİ / KASA KORUNDU</b>
+💡 <i>Gerekçe: Bültende Süper Lig veya majör Avrupa liglerinde risk/ödül dengesini karşılayan net bir HMS veya MS 1 tek maç vitrin fırsatı oluşmamıştır. KGA disiplini gereği zorlama seçim yapılmamıştır.</i>
 
 ━━━━━━━━━━━━━━━━━━━━
-
-💎 <b>3. KUPON: SÜRPRİZ DEĞER & FIRSAT AVCISI</b>
-🏟️ <b>Maç:</b> KFUM OSLO - FREDRİKSTAD (NORV - 19:00C)
-🎯 <b>Öneri:</b> KG Var (<b>1,41</b>) veya 2.5 Üst (<b>1,49</b>)
-💰 <b>Yatırım Payı (%20):</b> <b>200 TL</b> (Ekstra Getiri)
-
+💎 <b>3. KUPON: HOLLANDA & DEĞER FIRSATI</b>
+💰 <b>Ayrılan Bütçe:</b> 200 TL (%20)
+🛡️ <b>DURUM:</b> <b>PAS GEÇİLDİ / KASA KORUNDU</b>
+💡 <i>Gerekçe: Günün bülteninde Tier 1 tempo ligi (Hollanda Eredivisie / Eerste Divisie vb.) müsabakası bulunmamaktadır.</i>
 ━━━━━━━━━━━━━━━━━━━━
-🛡️ <b>MBS & İDDAA GÜVENCESİ:</b> Bültendeki maçların MBS şartları tam olarak gözetilmiştir. Tek maça kasanın %50'sini basma riski kaldırılmıştır.
+
+🛡️ <b>KGA KASA BİLGİSİ:</b>
+• <b>Aktif Bahis:</b> 500 TL (Ana Kale)
+• <b>Kasada Kalan / Korunan:</b> 500 TL (Yedek Kasa)
+• <i>"Kazanmanın ilk kuralı, gereksiz risk almayıp kasayı korumaktır."</i>
 
 ━━━━━━━━━━━━━━━━━━━━
 💰 <b>KGA 100X OTONOM KASA & BİLEŞİK BÜYÜME RAPORU</b>

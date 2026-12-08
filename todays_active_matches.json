@@ -1,23 +1,23 @@
 [
   {
-    "home": "STURM GRAZ",
-    "away": "AUSTRİA WİEN 1",
-    "tag": "🏰 Ana Kale (MBS 1)",
-    "target": "3.5 Alt (1,29)",
-    "saat": "19:00C"
+    "home": "SİARKA TARNOBRZEG",
+    "away": "STAL RZESZOW",
+    "tag": "🏰 Ana Kale (MBS 3)",
+    "target": "3.5 Alt (1,34)",
+    "saat": "14:00"
   },
   {
-    "home": "KFUM OSLO",
-    "away": "FREDRİKSTAD",
+    "home": "BENEVENTO",
+    "away": "PADOVA 1",
     "tag": "🏰 Ana Kale (MBS 1)",
-    "target": "3.5 Alt (1,34)",
-    "saat": "19:00C"
+    "target": "3.5 Alt (1,26)",
+    "saat": "14:30C"
   },
   {
-    "home": "RENNES",
-    "away": "BREST 1",
-    "tag": "🏰 Ana Kale (MBS 1)",
-    "target": "3.5 Alt (1,34)",
-    "saat": "19:15C"
+    "home": "FLORİDSDORFER",
+    "away": "ASK VOİTSBERG",
+    "tag": "🏰 Ana Kale (MBS 3)",
+    "target": "3.5 Alt (1,28)",
+    "saat": "16:30C"
   }
 ]
