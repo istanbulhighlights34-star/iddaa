@@ -1,47 +1,71 @@
-🎯 <b>KİNETİK GOL ALGORİTMASI 3.0 (KGA) GÜNLÜK RAPOR</b>
-📅 <b>Tarih:</b> 08.12.2026 Salı
-💼 <b>Kasa Yönetimi:</b> 1.000 TL Kasa Dağılımı
+📊 <b>KİNETİK GOL ALGORİTMASI 3.0 (KGA) GÜNLÜK BÜLTEN RAPORU</b>
+📅 <b>Tarih:</b> 09.12.2026 Çarşamba
+🔍 <b>Algoritmik Filtre:</b> Kara Liste Kontrolü & Likidite/xG Doğrulaması Tamamlandı.
+━━━━━━━━━━━━━━━━━━━━
+
+🛡️ <b>KGA GÜVENLİK VE KARA LİSTE DENETİMİ</b>
+⛔ <i>Getafe - Inter Club d'Escaldes</i>: Pragmatik Kısır Kurgu / Düşük Ritim (Elendi)
+⛔ <i>Southampton - Burnley</i>: Burnley Katı Blok Savunması (Elendi)
+⛔ <i>FC Andorra - Mallorca</i>: İSP2 Yapısal Kısırlık & Katı Blok (Elendi)
 
 ━━━━━━━━━━━━━━━━━━━━
 🏰 <b>1. KUPON: "ANA KALE" (3.5 ALT GÜVENCE KOMBİNİ)</b>
-💰 <b>Önerilen Tutar:</b> 500 TL (%50)
-🎯 <b>Hedef Aralık:</b> 1.85 – 2.15 Toplam Oran
+💰 <b>Bütçe Dağılımı:</b> Kasanın %50'si (500 TL)
+🎯 <b>Hedef:</b> Yüksek defansif disiplin, minimum 4 gol riski.
 
-⏰ <b>14:00</b> | POLK (MBS: 3)
-⚽ <b>Siarka Tarnobrzeg - Stal Rzeszow</b>
-🎯 <b>Tercih:</b> 3.5 ALT
-📊 <b>Oran:</b> 1.34
+⏱️ <b>20:00</b> | KITAK | <b>Palmeiras - Deportivo Toluca</b>
+• <b>Tercih:</b> 3.5 Alt
+• <b>Oran:</b> <code>1.22</code> (MBS 1)
+• <i>Analiz:</i> Kıta kupası eleme dengesi, Palmeiras'ın kontrollü orta saha presi ve düşük geçiş hızı.
 
-⏰ <b>16:30</b> | AVU2 (MBS: 3)
-⚽ <b>Floridsdorfer - ASK Voitsberg</b>
-🎯 <b>Tercih:</b> 3.5 ALT
-📊 <b>Oran:</b> 1.28
+⏱️ <b>20:45</b> | AVKL | <b>Brann - Braga</b>
+• <b>Tercih:</b> 3.5 Alt
+• <b>Oran:</b> <code>1.30</code> (MBS 1)
+• <i>Analiz:</i> Brann'ın evinde kurduğu temkinli çift hat blok savunması; Braga'nın deplasman pragmatizmi.
 
-⏰ <b>19:15</b> | İTSB (MBS: 1)
-⚽ <b>Ascoli - Juve Stabia</b>
-🎯 <b>Tercih:</b> 3.5 ALT
-📊 <b>Oran:</b> 1.27
+⏱️ <b>20:45</b> | AVKL | <b>Kopenhag - Lugano</b>
+• <b>Tercih:</b> 3.5 Alt
+• <b>Oran:</b> <code>1.30</code> (MBS 1)
+• <i>Analiz:</i> Lugano'nun katı savunma kurgusu ve Kopenhag'ın riskten kaçınan turnuva stratejisi.
 
-📈 <b>Toplam Oran:</b> 2.18
-💡 <i>Analiz Notu: Defansif hat derinliği yüksek, tempo baskısı düşük ve xG kısırlığı verilerle sabit 3 karşılaşma kronolojik sırayla güvenceye alınmıştır.</i>
+📈 <b>Toplam Oran:</b> <code>2.06</code>
+🛡️ <b>MBS Uyumu:</b> %100 Uyumlu (Tümü MBS 1)
 ━━━━━━━━━━━━━━━━━━━━
 
 ⚡ <b>2. KUPON: 360° BÜYÜK MAÇ & HANDİKAP RADARI</b>
-💰 <b>Ayrılan Bütçe:</b> 300 TL (%30)
-🛡️ <b>DURUM:</b> <b>PAS GEÇİLDİ / KASA KORUNDU</b>
-💡 <i>Gerekçe: Bültende Süper Lig veya majör Avrupa liglerinde risk/ödül dengesini karşılayan net bir HMS veya MS 1 tek maç vitrin fırsatı oluşmamıştır. KGA disiplini gereği zorlama seçim yapılmamıştır.</i>
+💰 <b>Bütçe Dağılımı:</b> Kasanın %30'u (300 TL)
+🎯 <b>Hedef:</b> Net kalite farkı & baskın favori handikap değeri.
 
-━━━━━━━━━━━━━━━━━━━━
-💎 <b>3. KUPON: HOLLANDA & DEĞER FIRSATI</b>
-💰 <b>Ayrılan Bütçe:</b> 200 TL (%20)
-🛡️ <b>DURUM:</b> <b>PAS GEÇİLDİ / KASA KORUNDU</b>
-💡 <i>Gerekçe: Günün bülteninde Tier 1 tempo ligi (Hollanda Eredivisie / Eerste Divisie vb.) müsabakası bulunmamaktadır.</i>
+⏱️ <b>23:00</b> | ŞMPL | <b>Liverpool - Porto</b>
+• <b>Tercih:</b> Handikaplı MS 1 (HMS 1: -1 Handikap)
+• <b>Oran:</b> <code>1.94</code> (MBS 1)
+• <i>Analiz:</i> Anfield zeminindeki yoğun gegenpressing temposu ve Porto'nun eksik rotasyonuyla Liverpool'un en az 2 farklı galibiyet senaryosu KGA projeksiyonlarında %68 olasılıkla öne çıkıyor.
+
+📈 <b>Tek Maç Oranı:</b> <code>1.94</code>
+🛡️ <b>MBS Uyumu:</b> Tek Maç Onaylı (MBS 1)
 ━━━━━━━━━━━━━━━━━━━━
 
-🛡️ <b>KGA KASA BİLGİSİ:</b>
-• <b>Aktif Bahis:</b> 500 TL (Ana Kale)
-• <b>Kasada Kalan / Korunan:</b> 500 TL (Yedek Kasa)
-• <i>"Kazanmanın ilk kuralı, gereksiz risk almayıp kasayı korumaktır."</i>
+💎 <b>3. KUPON: HÜCUM DİNAMİĞİ & DEĞER RADARI</b>
+💰 <b>Bütçe Dağılımı:</b> Kasanın %20'si (200 TL)
+🎯 <b>Hedef:</b> Yüksek xG üretim bandı ve geçiş hücumu fırsatları.
+<i>(Not: Bültende yerel Hollanda Eredivisie/Eerste fikstürü yer almadığından, Şampiyonlar Ligi'nin en yüksek ritimli iki hücum müsabakası seçilmiştir.)</i>
+
+⏱️ <b>20:45</b> | ŞMPL | <b>Slovan Bratislava - Shakhtar Donetsk</b>
+• <b>Tercih:</b> 2.5 Üst
+• <b>Oran:</b> <code>1.44</code> (MBS 1)
+• <i>Analiz:</i> Bratislava'nın açık alan zaafları ve Shakhtar'ın direkt hücum geçişleri 2.5 üst baremini erken dakikalarda aktifleştirecektir.
+
+⏱️ <b>23:00</b> | ŞMPL | <b>B. Dortmund - Inter</b>
+• <b>Tercih:</b> 2.5 Üst
+• <b>Oran:</b> <code>1.28</code> (MBS 1)
+• <i>Analiz:</i> Signal Iduna Park'ta iki formda hücum hattının xG projeksiyonu 3.10 bandında; karşılıklı gollerle 2.5 üstün aşılması beklenmektedir.
+
+📈 <b>Toplam Oran:</b> <code>1.84</code>
+🛡️ <b>MBS Uyumu:</b> %100 Uyumlu (MBS 1)
+━━━━━━━━━━━━━━━━━━━━
+
+📌 <b>DİSİPLİN VE KASA PROTOKOLÜ:</b>
+KGA 3.0 kasasında oran avcılığına yer yoktur. Yalnızca algoritmik şartları sağlayan güvenli seçimlerle sermaye korunur ve büyütülür. Bol şanslar dileriz!
 
 ━━━━━━━━━━━━━━━━━━━━
 💰 <b>KGA 100X OTONOM KASA & BİLEŞİK BÜYÜME RAPORU</b>
