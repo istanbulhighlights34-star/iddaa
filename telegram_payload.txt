@@ -1,71 +1,33 @@
-📊 <b>KİNETİK GOL ALGORİTMASI 3.0 (KGA) GÜNLÜK BÜLTEN RAPORU</b>
-📅 <b>Tarih:</b> 09.12.2026 Çarşamba
-🔍 <b>Algoritmik Filtre:</b> Kara Liste Kontrolü & Likidite/xG Doğrulaması Tamamlandı.
+⚽ <b>KİNETİK GOL ALGORİTMASI 3.0 (KGA) - 360° ÇOK YÖNLÜ BÜLTEN RAPORU</b>
+📅 <b>Tarih:</b> 10.12.2026 Perşembe
+⚡ <b>Model:</b> KGA 3.0 (3.5 Alt Ana Kale & 360° Handikap Radarı)
 ━━━━━━━━━━━━━━━━━━━━
 
-🛡️ <b>KGA GÜVENLİK VE KARA LİSTE DENETİMİ</b>
-⛔ <i>Getafe - Inter Club d'Escaldes</i>: Pragmatik Kısır Kurgu / Düşük Ritim (Elendi)
-⛔ <i>Southampton - Burnley</i>: Burnley Katı Blok Savunması (Elendi)
-⛔ <i>FC Andorra - Mallorca</i>: İSP2 Yapısal Kısırlık & Katı Blok (Elendi)
-
-━━━━━━━━━━━━━━━━━━━━
 🏰 <b>1. KUPON: "ANA KALE" (3.5 ALT GÜVENCE KOMBİNİ)</b>
-💰 <b>Bütçe Dağılımı:</b> Kasanın %50'si (500 TL)
-🎯 <b>Hedef:</b> Yüksek defansif disiplin, minimum 4 gol riski.
+<i>Kural: 10 farklı skorda (0-0 dan 2-1 e) firesiz kazandırır. İddaa MBS 3 kuralına %100 uyumludur.</i>
+• <b>1. Maç (MBS 3):</b> ORLEANS - CAEN 1 (FRUL - 22:45C) ➔ <b>3.5 ALT (1,23)</b>
+• <b>2. Maç (MBS 1):</b> MJALLBY - PAFOS FC 1 (AVKL - 23:00C) ➔ <b>3.5 ALT (1,21)</b>
+• <b>3. Maç (MBS 1):</b> LEVSKİ SOFYA - LİLLESTROM 1 (AVRL - 23:00C) ➔ <b>3.5 ALT (1,21)</b>
+🎯 <b>Toplam Kupon Oranı:</b> <b>1.80</b>
+💰 <b>Yatırım Payı (%50):</b> <b>500 TL</b> (Kasanın Sarsılmaz Taşıyıcısı)
 
-⏱️ <b>20:00</b> | KITAK | <b>Palmeiras - Deportivo Toluca</b>
-• <b>Tercih:</b> 3.5 Alt
-• <b>Oran:</b> <code>1.22</code> (MBS 1)
-• <i>Analiz:</i> Kıta kupası eleme dengesi, Palmeiras'ın kontrollü orta saha presi ve düşük geçiş hızı.
-
-⏱️ <b>20:45</b> | AVKL | <b>Brann - Braga</b>
-• <b>Tercih:</b> 3.5 Alt
-• <b>Oran:</b> <code>1.30</code> (MBS 1)
-• <i>Analiz:</i> Brann'ın evinde kurduğu temkinli çift hat blok savunması; Braga'nın deplasman pragmatizmi.
-
-⏱️ <b>20:45</b> | AVKL | <b>Kopenhag - Lugano</b>
-• <b>Tercih:</b> 3.5 Alt
-• <b>Oran:</b> <code>1.30</code> (MBS 1)
-• <i>Analiz:</i> Lugano'nun katı savunma kurgusu ve Kopenhag'ın riskten kaçınan turnuva stratejisi.
-
-📈 <b>Toplam Oran:</b> <code>2.06</code>
-🛡️ <b>MBS Uyumu:</b> %100 Uyumlu (Tümü MBS 1)
 ━━━━━━━━━━━━━━━━━━━━
 
 ⚡ <b>2. KUPON: 360° BÜYÜK MAÇ & HANDİKAP RADARI</b>
-💰 <b>Bütçe Dağılımı:</b> Kasanın %30'u (300 TL)
-🎯 <b>Hedef:</b> Net kalite farkı & baskın favori handikap değeri.
+🏟️ <b>Maç:</b> TRABZONSPOR - JABLONEC 1 (AVKL - 20:45C) [MBS 1 - TEK MAÇ OYNANABİLİR]
+🎯 <b>Öneri:</b> Handikaplı Maç Sonucu <b>H1 (2.06)</b> (Net Galibiyet / En Az 2 Fark)
+🔍 <i>Teşhis:</i> Favori takımın kalite farkı ve tempolu hücum gücü ile handikap barajını aşması bekleniyor.
+💰 <b>Yatırım Payı (%30):</b> <b>300 TL</b> (Değerli Çarpan Hedefi)
 
-⏱️ <b>23:00</b> | ŞMPL | <b>Liverpool - Porto</b>
-• <b>Tercih:</b> Handikaplı MS 1 (HMS 1: -1 Handikap)
-• <b>Oran:</b> <code>1.94</code> (MBS 1)
-• <i>Analiz:</i> Anfield zeminindeki yoğun gegenpressing temposu ve Porto'nun eksik rotasyonuyla Liverpool'un en az 2 farklı galibiyet senaryosu KGA projeksiyonlarında %68 olasılıkla öne çıkıyor.
-
-📈 <b>Tek Maç Oranı:</b> <code>1.94</code>
-🛡️ <b>MBS Uyumu:</b> Tek Maç Onaylı (MBS 1)
 ━━━━━━━━━━━━━━━━━━━━
 
-💎 <b>3. KUPON: HÜCUM DİNAMİĞİ & DEĞER RADARI</b>
-💰 <b>Bütçe Dağılımı:</b> Kasanın %20'si (200 TL)
-🎯 <b>Hedef:</b> Yüksek xG üretim bandı ve geçiş hücumu fırsatları.
-<i>(Not: Bültende yerel Hollanda Eredivisie/Eerste fikstürü yer almadığından, Şampiyonlar Ligi'nin en yüksek ritimli iki hücum müsabakası seçilmiştir.)</i>
+💎 <b>3. KUPON: SÜRPRİZ DEĞER & FIRSAT AVCISI</b>
+🏟️ <b>Maç:</b> MARSİLYA - CELTA VİGO 1 (AVRL - 20:45C)
+🎯 <b>Öneri:</b> KG Var (<b>1,59</b>) veya 2.5 Üst (<b>1,76</b>)
+💰 <b>Yatırım Payı (%20):</b> <b>200 TL</b> (Ekstra Getiri)
 
-⏱️ <b>20:45</b> | ŞMPL | <b>Slovan Bratislava - Shakhtar Donetsk</b>
-• <b>Tercih:</b> 2.5 Üst
-• <b>Oran:</b> <code>1.44</code> (MBS 1)
-• <i>Analiz:</i> Bratislava'nın açık alan zaafları ve Shakhtar'ın direkt hücum geçişleri 2.5 üst baremini erken dakikalarda aktifleştirecektir.
-
-⏱️ <b>23:00</b> | ŞMPL | <b>B. Dortmund - Inter</b>
-• <b>Tercih:</b> 2.5 Üst
-• <b>Oran:</b> <code>1.28</code> (MBS 1)
-• <i>Analiz:</i> Signal Iduna Park'ta iki formda hücum hattının xG projeksiyonu 3.10 bandında; karşılıklı gollerle 2.5 üstün aşılması beklenmektedir.
-
-📈 <b>Toplam Oran:</b> <code>1.84</code>
-🛡️ <b>MBS Uyumu:</b> %100 Uyumlu (MBS 1)
 ━━━━━━━━━━━━━━━━━━━━
-
-📌 <b>DİSİPLİN VE KASA PROTOKOLÜ:</b>
-KGA 3.0 kasasında oran avcılığına yer yoktur. Yalnızca algoritmik şartları sağlayan güvenli seçimlerle sermaye korunur ve büyütülür. Bol şanslar dileriz!
+🛡️ <b>MBS & İDDAA GÜVENCESİ:</b> Bültendeki maçların MBS şartları tam olarak gözetilmiştir. Tek maça kasanın %50'sini basma riski kaldırılmıştır.
 
 ━━━━━━━━━━━━━━━━━━━━
 💰 <b>KGA 100X OTONOM KASA & BİLEŞİK BÜYÜME RAPORU</b>

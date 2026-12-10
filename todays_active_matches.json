@@ -1,23 +1,23 @@
 [
   {
-    "home": "AL FAİSALY FC",
-    "away": "AL KHALEEJ SAİHAT FC 1",
-    "tag": "🏰 Ana Kale (MBS 2)",
-    "target": "3.5 Alt (1,22)",
-    "saat": "17:45C"
-  },
-  {
-    "home": "PALMEİRAS SP",
-    "away": "DEPORTİVO TOLUCA 1",
+    "home": "NK CELJE",
+    "away": "OLYMPİACOS",
     "tag": "🏰 Ana Kale (MBS 1)",
-    "target": "3.5 Alt (1,22)",
-    "saat": "20:00C"
+    "target": "3.5 Alt (1,31)",
+    "saat": "20:45C"
   },
   {
-    "home": "ZAWİSZA BYDGOSZCZ",
-    "away": "GKS TYCHY",
+    "home": "RENNES",
+    "away": "DİNAMO ZAGREB 1",
+    "tag": "🏰 Ana Kale (MBS 1)",
+    "target": "3.5 Alt (1,33)",
+    "saat": "20:45C"
+  },
+  {
+    "home": "ORLEANS",
+    "away": "CAEN 1",
     "tag": "🏰 Ana Kale (MBS 3)",
-    "target": "3.5 Alt (1,21)",
-    "saat": "20:00C"
+    "target": "3.5 Alt (1,23)",
+    "saat": "22:45C"
   }
 ]
