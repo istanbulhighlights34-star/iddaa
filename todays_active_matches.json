@@ -1,23 +1,23 @@
 [
   {
-    "home": "NK CELJE",
-    "away": "OLYMPİACOS",
+    "home": "PERTH GLORY",
+    "away": "MELBOURNE CİTY FC",
     "tag": "🏰 Ana Kale (MBS 1)",
-    "target": "3.5 Alt (1,31)",
-    "saat": "20:45C"
+    "target": "3.5 Alt (1,28)",
+    "saat": "13:45C"
   },
   {
-    "home": "RENNES",
-    "away": "DİNAMO ZAGREB 1",
-    "tag": "🏰 Ana Kale (MBS 1)",
-    "target": "3.5 Alt (1,33)",
-    "saat": "20:45C"
-  },
-  {
-    "home": "ORLEANS",
-    "away": "CAEN 1",
+    "home": "AL NAJMA",
+    "away": "AL ITTİFAQ",
     "tag": "🏰 Ana Kale (MBS 3)",
-    "target": "3.5 Alt (1,23)",
-    "saat": "22:45C"
+    "target": "3.5 Alt (1,25)",
+    "saat": "18:00C"
+  },
+  {
+    "home": "WİSLA PLOCK",
+    "away": "RAKOW CZESTOCHOWA",
+    "tag": "🏰 Ana Kale (MBS 2)",
+    "target": "3.5 Alt (1,31)",
+    "saat": "20:00C"
   }
 ]
