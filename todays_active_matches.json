@@ -1,23 +1,23 @@
 [
   {
-    "home": "PERTH GLORY",
-    "away": "MELBOURNE CİTY FC",
-    "tag": "🏰 Ana Kale (MBS 1)",
-    "target": "3.5 Alt (1,28)",
-    "saat": "13:45C"
-  },
-  {
-    "home": "AL NAJMA",
-    "away": "AL ITTİFAQ",
+    "home": "ATHLETİC BİLBAO B",
+    "away": "UD OURENSE 1",
     "tag": "🏰 Ana Kale (MBS 3)",
-    "target": "3.5 Alt (1,25)",
-    "saat": "18:00C"
+    "target": "3.5 Alt (1,24)",
+    "saat": "14:00"
   },
   {
-    "home": "WİSLA PLOCK",
-    "away": "RAKOW CZESTOCHOWA",
+    "home": "NK SLAVEN",
+    "away": "NK RUDES 1",
+    "tag": "🏰 Ana Kale (MBS 3)",
+    "target": "3.5 Alt (1,28)",
+    "saat": "14:30C"
+  },
+  {
+    "home": "BURTON ALBİON",
+    "away": "READİNG",
     "tag": "🏰 Ana Kale (MBS 2)",
-    "target": "3.5 Alt (1,31)",
-    "saat": "20:00C"
+    "target": "3.5 Alt (1,29)",
+    "saat": "15:30C"
   }
 ]
