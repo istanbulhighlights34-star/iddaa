@@ -1,64 +1,35 @@
-🎯 <b>KİNETİK GOL ALGORİTMASI 3.0 (KGA) GÜNLÜK BÜLTEN RAPORU</b>
-📅 <b>Tarih:</b> 13.12.2026 Pazar
-🛡️ <b>Denetim Durumu:</b> Kara Liste filtreleri uygulandı, riskli ve kış şartlarındaki ligler elendi.
+📊 <b>KİNETİK GOL ALGORİTMASI 3.0 (KGA) GÜNLÜK RAPOR</b>
+📅 <b>Tarih:</b> 14.12.2026 | Pazartesi
+🕒 <b>Durum:</b> Bülten Filtreleme ve Risk Analizi Tamamlandı
 
+━━━━━━━━━━━━━━━━━━━━
+⚠️ <b>BÜLTEN VE VERİ DENETİM RAPORU</b>
+Sistem filtresinden geçen güvenli aday maç havuzunda bugün (14.12.2026) KGA 3.0 algoritmik kriterlerini, xG eşiklerini ve MBS/oran standartlarını karşılayan onaylı maç bulunmamaktadır. 
+
+KGA 3.0 Altın Disiplin Kuralı gereğince zorlama analiz veya yapay seçim yapılmamıştır.
 ━━━━━━━━━━━━━━━━━━━━
 
 🏰 <b>1. KUPON: "ANA KALE" (3.5 ALT GÜVENCE KOMBİNİ)</b>
-💰 <b>Kasa Tahsisi:</b> %50 (500 TL)
-🎯 <b>Strateji:</b> Katı savunma blokları, düşük tempo ve yüksek xG direnci.
-
-🕒 <b>15:30</b> | <b>Belçika Pro League</b>
-⚽ <b>Anderlecht - Charleroi</b>
-📌 <b>Tercih:</b> 3.5 Alt
-📊 <b>Oran:</b> 1.31 (MBS: 1)
-
-🕒 <b>16:00</b> | <b>Trendyol Süper Lig</b>
-⚽ <b>Göztepe - Konyaspor</b>
-📌 <b>Tercih:</b> 3.5 Alt
-📊 <b>Oran:</b> 1.22 (MBS: 1)
-
-🕒 <b>16:00</b> | <b>İspanya La Liga</b>
-⚽ <b>Atletico Madrid - Valencia</b>
-📌 <b>Tercih:</b> 3.5 Alt
-📊 <b>Oran:</b> 1.31 (MBS: 1)
-
-📈 <b>Toplam Oran:</b> 2.09
-🛡️ <b>Güvence Notu:</b> Hollanda ve Almanya ligleri kural gereği kupon dışı bırakılmış, defansif xGA metrikleri en kararlı 3 maç kronolojik sırayla bağlanmıştır.
-
-━━━━━━━━━━━━━━━━━━━━
+💰 <b>Ayrılan Bütçe:</b> Kasanın %50'si (500 TL)
+📌 <b>Durum:</b> <b>PAS GEÇİLDİ / KASA KORUNDU 🛡️</b>
+<i>Gerekçe: İddaa MBS 3 kuralına ve 1.20 - 1.35 bandına tam uyum sağlayan 3 adet risksiz defansif blok maçı bültende oluşmamıştır. Kasa riske atılmamıştır.</i>
 
 ⚡ <b>2. KUPON: 360° BÜYÜK MAÇ & HANDİKAP RADARI</b>
-💰 <b>Kasa Tahsisi:</b> %30 (300 TL)
-🎯 <b>Strateji:</b> Saha avantajı yüksek, form grafiği oturmuş favorinin handikap baremini aşması.
-
-🕒 <b>16:00</b> | <b>İspanya La Liga</b>
-⚽ <b>Atletico Madrid - Valencia</b>
-📌 <b>Tercih:</b> Handikaplı MS 1 (HMS 1)
-📊 <b>Oran:</b> 1.70 (MBS: 1 - Tek Maç)
-🔍 <b>Algoritmik Analiz:</b> Valencia deplasman savunmasındaki zaaflar ve Atletico Madrid'in iç saha hücum verimliliği simülasyonunda 2 farklı galibiyet ihtimali %68 üzerinde tespit edilmiştir. MBS 1 avantajıyla tek maç değerlendirilmiştir.
-
-━━━━━━━━━━━━━━━━━━━━
+💰 <b>Ayrılan Bütçe:</b> Kasanın %30'u (300 TL)
+📌 <b>Durum:</b> <b>PAS GEÇİLDİ 🛡️</b>
+<i>Gerekçe: Değer yaratan net handikap (HMS) veya MBS 1 tek maç bareminde pozitif xG makası tespit edilmemiştir.</i>
 
 💎 <b>3. KUPON: HOLLANDA & DEĞER FIRSATI</b>
-💰 <b>Kasa Tahsisi:</b> %20 (200 TL)
-🎯 <b>Strateji:</b> Tier 1 onaylı yüksek tempolu hücum geçişleri ve gol beklentisi (xG > 2.80).
-
-🕒 <b>16:30</b> | <b>Hollanda Eredivisie</b>
-⚽ <b>Groningen - Feyenoord</b>
-📌 <b>Tercih:</b> 2.5 Üst
-📊 <b>Oran:</b> 1.28 (MBS: 1)
-
-🕒 <b>16:30</b> | <b>Hollanda Eredivisie</b>
-⚽ <b>Willem II - ADO Den Haag</b>
-📌 <b>Tercih:</b> 2.5 Üst
-📊 <b>Oran:</b> 1.48 (MBS: 1)
-
-📈 <b>Toplam Oran:</b> 1.89
-🔍 <b>Algoritmik Analiz:</b> Her iki karşılaşmada da geçiş savunması zafiyetleri ve ceza sahası aksiyon frekansı bültenin en yüksek seviyesindedir.
+💰 <b>Ayrılan Bütçe:</b> Kasanın %20'si (200 TL)
+📌 <b>Durum:</b> <b>PAS GEÇİLDİ 🛡️</b>
+<i>Gerekçe: Tier 1 tempo liglerinde (HOL1/HOL2 vb.) bugün takvimsel olarak uygun yüksek tempolu KG Var / 2.5 Üst fırsatı bulunmamaktadır.</i>
 
 ━━━━━━━━━━━━━━━━━━━━
-⚠️ <i>KGA 3.0 Disiplin Hatırlatması: Kasa yönetimi kurallarına sadık kalınız. Duygusal bahislerden uzak durunuz.</i>
+🛡️ <b>KGA 3.0 SERMAYE DİSİPLİNİ HATIRLATMASI:</b>
+<code>"Bahis yatırımı sabır ve matematik işidir. Kriterlere uymayan bültende oynamamak, en karlı bahsi almaktır."</code>
+
+📌 Toplam Kasa: <b>%100 Korundu (1.000 TL)</b>
+⏳ Bir sonraki bülten taramasında görüşmek üzere.
 
 ━━━━━━━━━━━━━━━━━━━━
 💰 <b>KGA 100X OTONOM KASA & BİLEŞİK BÜYÜME RAPORU</b>
