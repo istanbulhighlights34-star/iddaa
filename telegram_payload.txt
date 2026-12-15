@@ -1,35 +1,33 @@
-📊 <b>KİNETİK GOL ALGORİTMASI 3.0 (KGA) GÜNLÜK RAPOR</b>
-📅 <b>Tarih:</b> 14.12.2026 | Pazartesi
-🕒 <b>Durum:</b> Bülten Filtreleme ve Risk Analizi Tamamlandı
-
-━━━━━━━━━━━━━━━━━━━━
-⚠️ <b>BÜLTEN VE VERİ DENETİM RAPORU</b>
-Sistem filtresinden geçen güvenli aday maç havuzunda bugün (14.12.2026) KGA 3.0 algoritmik kriterlerini, xG eşiklerini ve MBS/oran standartlarını karşılayan onaylı maç bulunmamaktadır. 
-
-KGA 3.0 Altın Disiplin Kuralı gereğince zorlama analiz veya yapay seçim yapılmamıştır.
+⚽ <b>KİNETİK GOL ALGORİTMASI 3.0 (KGA) - 360° ÇOK YÖNLÜ BÜLTEN RAPORU</b>
+📅 <b>Tarih:</b> 15.12.2026 Salı
+⚡ <b>Model:</b> KGA 3.0 (3.5 Alt Ana Kale & 360° Handikap Radarı)
 ━━━━━━━━━━━━━━━━━━━━
 
 🏰 <b>1. KUPON: "ANA KALE" (3.5 ALT GÜVENCE KOMBİNİ)</b>
-💰 <b>Ayrılan Bütçe:</b> Kasanın %50'si (500 TL)
-📌 <b>Durum:</b> <b>PAS GEÇİLDİ / KASA KORUNDU 🛡️</b>
-<i>Gerekçe: İddaa MBS 3 kuralına ve 1.20 - 1.35 bandına tam uyum sağlayan 3 adet risksiz defansif blok maçı bültende oluşmamıştır. Kasa riske atılmamıştır.</i>
-
-⚡ <b>2. KUPON: 360° BÜYÜK MAÇ & HANDİKAP RADARI</b>
-💰 <b>Ayrılan Bütçe:</b> Kasanın %30'u (300 TL)
-📌 <b>Durum:</b> <b>PAS GEÇİLDİ 🛡️</b>
-<i>Gerekçe: Değer yaratan net handikap (HMS) veya MBS 1 tek maç bareminde pozitif xG makası tespit edilmemiştir.</i>
-
-💎 <b>3. KUPON: HOLLANDA & DEĞER FIRSATI</b>
-💰 <b>Ayrılan Bütçe:</b> Kasanın %20'si (200 TL)
-📌 <b>Durum:</b> <b>PAS GEÇİLDİ 🛡️</b>
-<i>Gerekçe: Tier 1 tempo liglerinde (HOL1/HOL2 vb.) bugün takvimsel olarak uygun yüksek tempolu KG Var / 2.5 Üst fırsatı bulunmamaktadır.</i>
+<i>Kural: 10 farklı skorda (0-0 dan 2-1 e) firesiz kazandırır. İddaa MBS 3 kuralına %100 uyumludur.</i>
+• <b>1. Maç (MBS 3):</b> ATROMİTOS - AEK ATHENS (YUN - 20:00C) ➔ <b>3.5 ALT (1,21)</b>
+• <b>2. Maç (MBS 1):</b> CRYSTAL PALACE - SUNDERLAND 1 (İEFLK - 22:30C) ➔ <b>3.5 ALT (1,20)</b>
+• <b>3. Maç (MBS 2):</b> PETERBOROUGH - NOTTS COUNTY 1 (İN1 - 22:45C) ➔ <b>3.5 ALT (1,20)</b>
+🎯 <b>Toplam Kupon Oranı:</b> <b>1.74</b>
+💰 <b>Yatırım Payı (%50):</b> <b>500 TL</b> (Kasanın Sarsılmaz Taşıyıcısı)
 
 ━━━━━━━━━━━━━━━━━━━━
-🛡️ <b>KGA 3.0 SERMAYE DİSİPLİNİ HATIRLATMASI:</b>
-<code>"Bahis yatırımı sabır ve matematik işidir. Kriterlere uymayan bültende oynamamak, en karlı bahsi almaktır."</code>
 
-📌 Toplam Kasa: <b>%100 Korundu (1.000 TL)</b>
-⏳ Bir sonraki bülten taramasında görüşmek üzere.
+⚡ <b>2. KUPON: 360° BÜYÜK MAÇ & HANDİKAP RADARI</b>
+🏟️ <b>Maç:</b> BOLOGNA - US PALERMO 1 (İTK - 23:00C) [MBS 1 - TEK MAÇ OYNANABİLİR]
+🎯 <b>Öneri:</b> Handikaplı Maç Sonucu <b>H1 (2.21)</b> (Net Galibiyet / En Az 2 Fark)
+🔍 <i>Teşhis:</i> Favori takımın kalite farkı ve tempolu hücum gücü ile handikap barajını aşması bekleniyor.
+💰 <b>Yatırım Payı (%30):</b> <b>300 TL</b> (Değerli Çarpan Hedefi)
+
+━━━━━━━━━━━━━━━━━━━━
+
+💎 <b>3. KUPON: SÜRPRİZ DEĞER & FIRSAT AVCISI</b>
+🏟️ <b>Maç:</b> CONCORDİA - CSA STEAUA BUCURESTİ 1 (ROM2 - 20:00)
+🎯 <b>Öneri:</b> KG Var (<b>1,43</b>) veya 2.5 Üst (<b>1,47</b>)
+💰 <b>Yatırım Payı (%20):</b> <b>200 TL</b> (Ekstra Getiri)
+
+━━━━━━━━━━━━━━━━━━━━
+🛡️ <b>MBS & İDDAA GÜVENCESİ:</b> Bültendeki maçların MBS şartları tam olarak gözetilmiştir. Tek maça kasanın %50'sini basma riski kaldırılmıştır.
 
 ━━━━━━━━━━━━━━━━━━━━
 💰 <b>KGA 100X OTONOM KASA & BİLEŞİK BÜYÜME RAPORU</b>

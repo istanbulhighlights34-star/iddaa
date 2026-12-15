@@ -1,1 +1,23 @@
-[]
+[
+  {
+    "home": "ATROMİTOS",
+    "away": "AEK ATHENS",
+    "tag": "🏰 Ana Kale (MBS 3)",
+    "target": "3.5 Alt (1,21)",
+    "saat": "20:00C"
+  },
+  {
+    "home": "JAGİELLONİA BİALYSTOK",
+    "away": "POGON SZCZECİN 1",
+    "tag": "🏰 Ana Kale (MBS 2)",
+    "target": "3.5 Alt (1,29)",
+    "saat": "22:00C"
+  },
+  {
+    "home": "CRYSTAL PALACE",
+    "away": "SUNDERLAND 1",
+    "tag": "🏰 Ana Kale (MBS 1)",
+    "target": "3.5 Alt (1,20)",
+    "saat": "22:30C"
+  }
+]
