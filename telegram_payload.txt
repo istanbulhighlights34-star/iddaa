@@ -1,75 +1,63 @@
-🤖 <b>KİNETİK GOL ALGORİTMASI (KGA 3.0) GÜNLÜK BÜLTEN RAPORU</b>
-📅 <b>Tarih:</b> 19.12.2026 Cumartesi
-🕒 <b>Bülten Analiz Saati:</b> 14:45
-━━━━━━━━━━━━━━━━━━━━
-
-🛡️ <b>KGA FİLTRE VE KARA LİSTE DENETİMİ</b>
-Sistem simülasyonları; <b>Mallorca</b>, <b>Juventus</b> ve <b>Burnley</b> maçlarını aşırı pragmatik düşük xG yapıları ve riskli kilitlenme oranları sebebiyle <u>otomatik olarak filtrelemiş ve elemiştir</u>. Bültende kalan adaylar arasından en yüksek matematiksel beklentiye (EV+) sahip tercihler kronolojik sırayla derlenmiştir.
-
+📡 <b>KİNETİK GOL ALGORİTMASI 3.0 (KGA) BÜLTEN RAPORU</b>
+📅 <b>Tarih:</b> 20.12.2026 Pazar
+🛡️ <b>MBS Denetimi & Kara Liste Filtresi:</b> Tam Uyumlu / Onaylandı
 ━━━━━━━━━━━━━━━━━━━━
 
 🏰 <b>1. KUPON: "ANA KALE" (3.5 ALT GÜVENCE KOMBİNİ)</b>
-💰 <b>Kasa Tahsisi:</b> %50 (500 TL)
-🎯 <b>Hedef:</b> Maksimum Defansif Güvence & Kasa Büyütme
+💰 <b>Kasa Dağılımı:</b> %50 (500 TL)
+🎯 <b>Hedef:</b> Düşük xG, defansif disiplin ve kontrollü geçiş oyunları
 
-▫️ <b>15:30</b> | <b>İngiltere Championship</b> | <code>MBS 1</code>
-⚽ <b>Millwall - Charlton</b>
-📌 <b>Tercih:</b> 3.5 ALT | <b>Oran:</b> 1.26
-<i>(Millwall iç saha sert blok yapısı ve düşük gol beklentisi.)</i>
+⏰ <b>17:00</b> | İNUL: <b>Wealdstone - Barrow</b>
+• <b>Tercih:</b> 3.5 Alt
+• <b>Oran:</b> 1.26 <i>(MBS 3)</i>
 
-▫️ <b>15:30</b> | <b>İngiltere Championship</b> | <code>MBS 1</code>
-⚽ <b>Watford - Bolton</b>
-📌 <b>Tercih:</b> 3.5 ALT | <b>Oran:</b> 1.27
-<i>(Orta saha sıkışması ve temkinli geçiş oyunu.)</i>
+⏰ <b>18:00</b> | İSPP: <b>Arenas Club de Getxo - Unionistas</b>
+• <b>Tercih:</b> 3.5 Alt
+• <b>Oran:</b> 1.20 <i>(MBS 3)</i>
 
-▫️ <b>16:00</b> | <b>Trendyol Süper Lig</b> | <code>MBS 1</code>
-⚽ <b>Samsunspor - Gaziantep FK</b>
-📌 <b>Tercih:</b> 3.5 ALT | <b>Oran:</b> 1.29
-<i>(Taktiksel faul yoğunluğu ve kontrollü hücum setleri.)</i>
+⏰ <b>19:00</b> | T1L: <b>Muğlaspor Kulübü - Keçiörengücü</b>
+• <b>Tercih:</b> 3.5 Alt
+• <b>Oran:</b> 1.26 <i>(MBS 1)</i>
 
-📊 <b>Toplam Oran:</b> 2.06
-💵 <b>Tahmini Getiri:</b> 1.030 TL
-
+📊 <b>Toplam Oran:</b> <b>1.91</b>
+🧠 <b>KGA Analiz Notu:</b> Hollanda ve Almanya ligleri kural gereği kupon dışı bırakılmıştır. 4 gol baremini aşması matematiksel olarak en düşük olasılıklı, MBS kuralına tam uyumlu 3 maç kronolojik olarak bağlanmıştır.
 ━━━━━━━━━━━━━━━━━━━━
 
 ⚡ <b>2. KUPON: 360° BÜYÜK MAÇ & HANDİKAP RADARI</b>
-💰 <b>Kasa Tahsisi:</b> %30 (300 TL)
-🎯 <b>Hedef:</b> Yüksek Değer & Net Güç Ayrışması
+💰 <b>Kasa Dağılımı:</b> %30 (300 TL)
+🎯 <b>Hedef:</b> Net lig favorisinin dominant baskısı ve handikap baremini aşması
 
-▫️ <b>16:00</b> | <b>İspanya La Liga / Kupa</b> | <code>MBS 1</code>
-⚽ <b>Sevilla - Santander</b>
-📌 <b>Tercih:</b> HMS 1 (Handikap -1) | <b>Oran:</b> 1.99
-<i>(Sevilla'nın evindeki baskılı ön alan presi ve rakibine karşı kuracağı hücum üstünlüğü neticesinde en az 2 farklı galibiyet beklentisi.)</i>
+⏰ <b>19:00</b> | SÜPL: <b>Beşiktaş - Rizespor</b>
+• <b>Tercih:</b> Handikaplı MS 1 (HMS 1)
+• <b>Oran:</b> 1.72 <i>(MBS 1 - TEK MAÇ GÜVENCESİ)</i>
 
-📊 <b>Toplam Oran:</b> 1.99
-💵 <b>Tahmini Getiri:</b> 597 TL
-
+📊 <b>Toplam Oran:</b> <b>1.72</b>
+🧠 <b>KGA Analiz Notu:</b> İç sahada yüksek ön alan presi ve kanat varyasyonları ile maça ağırlığını koyması beklenen Beşiktaş için açılan 1.72 handikap değeri, tek maç MBS 1 avantajıyla optimize edilmiştir.
 ━━━━━━━━━━━━━━━━━━━━
 
 💎 <b>3. KUPON: HOLLANDA & TİER 1 TEMPO FIRSATI</b>
-💰 <b>Kasa Tahsisi:</b> %20 (200 TL)
-🎯 <b>Hedef:</b> Açık Alan & Yüksek xG Patlaması
+💰 <b>Kasa Dağılımı:</b> %20 (200 TL)
+🎯 <b>Hedef:</b> Açık alan geçişleri, ceza sahası aksiyonu ve karşılıklı skor ritmi
 
-▫️ <b>15:30</b> | <b>Almanya 2. Bundesliga</b> | <code>MBS 1</code>
-⚽ <b>Hannover 96 - Kaiserslautern</b>
-📌 <b>Tercih:</b> 2.5 ÜST | <b>Oran:</b> 1.42
-<i>(Almanya 2. Ligi Tier 1 geçiş temposu ve her iki takımın savunma arkası zaafları.)</i>
+⏰ <b>17:30</b> | İSKOP: <b>Rangers - Hearts</b>
+• <b>Tercih:</b> 2.5 Üst
+• <b>Oran:</b> 1.40 <i>(MBS 2 - Tier 1 Onaylı Lig)</i>
 
-▫️ <b>16:00</b> | <b>İsviçre Süper Ligi</b> | <code>MBS 2</code>
-⚽ <b>Vaduz - Lugano</b>
-📌 <b>Tercih:</b> 2.5 ÜST | <b>Oran:</b> 1.22
-<i>(Tier 1 onaylı İsviçre ligi yüksek hücum üretimi ve Lugano'nun dikine direkt oyunu.)</i>
+⏰ <b>18:45</b> | HOLL: <b>Go Ahead Eagles - Ajax</b>
+• <b>Tercih:</b> Karşılıklı Gol Var (KG Var)
+• <b>Oran:</b> 1.30 <i>(MBS 1 - Hollanda Eredivisie)</i>
 
-▫️ <b>16:30</b> | <b>Hollanda Ligi</b> | <code>MBS 3</code>
-⚽ <b>HHC Hardenberg - Katwijk</b>
-📌 <b>Tercih:</b> KG VAR | <b>Oran:</b> 1.28
-<i>(Geniş koridorlu Hollanda hücum ekolü ve karşılıklı pozisyon zenginliği.)</i>
-
-📊 <b>Toplam Oran:</b> 2.22
-💵 <b>Tahmini Getiri:</b> 444 TL
-
+📊 <b>Toplam Oran:</b> <b>1.82</b>
+🧠 <b>KGA Analiz Notu:</b> İskoçya Tier 1 yüksek şut hacimli Rangers-Hearts mücadelesi ile Hollanda Eredivisie'nin kırılgan savunma & hızlı hücum yapısına sahip Ajax karşılaşması yüksek skor üretimi için birleştirilmiştir.
 ━━━━━━━━━━━━━━━━━━━━
-⚠️ <i>KGA 3.0 Disiplin Notu: Kasayı her zaman belirtilen yüzdelere göre bölün. Plan dışı canlı bahislerden ve duygusal kuponlardan uzak durun.</i>
+
+⛔ <b>KGA KARA LİSTE DENETİM ÖZETİ:</b>
+• <i>Venezia - Monza:</i> Kısır 1-0 şablonu (Elendi)
+• <i>Genoa - Udinese:</i> Katı blok / düşük dinamizm (Elendi)
+• <i>Getafe - Levante:</i> Düşük top akıcılığı / faul tuzağı (Elendi)
+• <i>S.Gijon - Leganes:</i> İSP2 pragmatik savunma filtresi (Elendi)
+
+⚠️ <i>KGA 3.0 Disiplin Kuralı: Kasa yönetiminde belirlenen %50 / %30 / %20 yüzdelerine ve duygudan uzak analitik planlamaya sadık kalınız.</i>
 
 ━━━━━━━━━━━━━━━━━━━━
 💰 <b>KGA 100X OTONOM KASA & BİLEŞİK BÜYÜME RAPORU</b>
