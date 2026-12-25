@@ -1,1 +1,23 @@
-[]
+[
+  {
+    "home": "CA BATNA",
+    "away": "CR BENİ THOUR 1",
+    "tag": "🏰 Ana Kale (MBS 3)",
+    "target": "3.5 Alt ()",
+    "saat": "17:00"
+  },
+  {
+    "home": "ESM KOLEA",
+    "away": "JSM TİARET 1",
+    "tag": "🏰 Ana Kale (MBS 3)",
+    "target": "3.5 Alt ()",
+    "saat": "17:00"
+  },
+  {
+    "home": "GC MASCARA",
+    "away": "JRB TAGHİT 1",
+    "tag": "🏰 Ana Kale (MBS 3)",
+    "target": "3.5 Alt (1,72)",
+    "saat": "17:00"
+  }
+]
