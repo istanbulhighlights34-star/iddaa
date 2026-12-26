@@ -1,23 +1,23 @@
 [
   {
-    "home": "CA BATNA",
-    "away": "CR BENİ THOUR 1",
+    "home": "BALLİNAMALLARD UNİTED FC",
+    "away": "MOYOLA PARK 1",
     "tag": "🏰 Ana Kale (MBS 3)",
-    "target": "3.5 Alt ()",
+    "target": "3.5 Alt (1,21)",
+    "saat": "17:00C"
+  },
+  {
+    "home": "H HEMPSTEAD",
+    "away": "CHESHAM UNİTED 1",
+    "tag": "🏰 Ana Kale (MBS 3)",
+    "target": "3.5 Alt (1,22)",
     "saat": "17:00"
   },
   {
-    "home": "ESM KOLEA",
-    "away": "JSM TİARET 1",
+    "home": "CONNAH'S",
+    "away": "TNS",
     "tag": "🏰 Ana Kale (MBS 3)",
-    "target": "3.5 Alt ()",
-    "saat": "17:00"
-  },
-  {
-    "home": "GC MASCARA",
-    "away": "JRB TAGHİT 1",
-    "tag": "🏰 Ana Kale (MBS 3)",
-    "target": "3.5 Alt (1,72)",
-    "saat": "17:00"
+    "target": "3.5 Alt (1,23)",
+    "saat": "17:30C"
   }
 ]
