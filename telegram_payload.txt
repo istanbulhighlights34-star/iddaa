@@ -1,70 +1,33 @@
-📊 <b>KİNETİK GOL ALGORİTMASI 3.0 (KGA) GÜNLÜK BÜLTEN RAPORU</b>
+⚽ <b>KİNETİK GOL ALGORİTMASI 3.0 (KGA) - 360° ÇOK YÖNLÜ BÜLTEN RAPORU</b>
 📅 <b>Tarih:</b> 29.12.2026 Salı
-🕒 <b>Algoritma Durumu:</b> Aktif / Canlı Denetim Devrede
-
-━━━━━━━━━━━━━━━━━━━━
-🛡️ <b>KGA GÜVENLİK VE KARA LİSTE DENETİMİ</b>
-⛔ <b>Otomatik Elenen Takım/Maç:</b>
-• 22:45 İNCH | Burnley - Lincoln City <i>(Gerekçe: Pragmatik 1-0 Kurgusu / Aşırı Katı Blok - Kara Liste)</i>
-⭐ <b>Tier 1 & Standart İnceleme:</b> Kalan bülten taranmış, MBS ve tempo metriklerine göre filtreleme tamamlanmıştır.
+⚡ <b>Model:</b> KGA 3.0 (3.5 Alt Ana Kale & 360° Handikap Radarı)
 ━━━━━━━━━━━━━━━━━━━━
 
-🏰 <b>1. KUPON: "ANA KALE" GÜVENCE KOMBİNİ</b>
-<i>(Kasa Payı: %50 — 500 TL | Hedef: Defansif Denge & Kasa Büyütme)</i>
-<b>Kural Denetimi:</b> 3 Maç, MBS Uyumlu, 3.5 Alt Oran Bandı [1.20 - 1.35]
-
-1️⃣ <b>12:00</b> | U20H | <b>Ürdün U20 - Lübnan U20</b>
-• <b>Tercih:</b> 3.5 Alt
-• <b>Oran:</b> <code>1.23</code> (MBS: 2)
-
-2️⃣ <b>15:55</b> | BAE | <b>Sharjah FC - Al-Nasr Dubai SC</b>
-• <b>Tercih:</b> 3.5 Alt
-• <b>Oran:</b> <code>1.23</code> (MBS: 2)
-
-3️⃣ <b>18:45</b> | BAE | <b>Al Jazira - FC Baniyas</b>
-• <b>Tercih:</b> 3.5 Alt
-• <b>Oran:</b> <code>1.28</code> (MBS: 2)
-
-📈 <b>Toplam Oran:</b> <code>1.94</code>
-💰 <b>Yatırılan Tutar:</b> 500 TL
-🎯 <b>Tahmini Getiri:</b> 968.10 TL
-📝 <i>KGA Notu: Üç karşılaşma da kontrollü oyun yapısı ve düşük bitiricilik hacmi parametreleriyle 4 gol barajının altında kalmaya en elverişli profildedir.</i>
+🏰 <b>1. KUPON: "ANA KALE" (3.5 ALT GÜVENCE KOMBİNİ)</b>
+<i>Kural: 10 farklı skorda (0-0 dan 2-1 e) firesiz kazandırır. İddaa MBS 3 kuralına %100 uyumludur.</i>
+• <b>1. Maç (MBS 2):</b> COLCHESTER - CRAWLEY TOWN 1 (İN2 - 22:45C) ➔ <b>3.5 ALT (1,20)</b>
+• <b>2. Maç (MBS 2):</b> BALLYMENA U - BANGOR FC 1 (KİRLP - 22:45C) ➔ <b>3.5 ALT (1,21)</b>
+• <b>3. Maç (MBS 2):</b> YORK CİTY - FLEETWOOD 1 (İN2 - 22:45C) ➔ <b>3.5 ALT (1,21)</b>
+🎯 <b>Toplam Kupon Oranı:</b> <b>1.76</b>
+💰 <b>Yatırım Payı (%50):</b> <b>500 TL</b> (Kasanın Sarsılmaz Taşıyıcısı)
 
 ━━━━━━━━━━━━━━━━━━━━
 
-⚡ <b>2. KUPON: 360° BÜYÜK MAÇ RADARI</b>
-<i>(Kasa Payı: %30 — 300 TL | Tek Maç MBS 1 Değerleme)</i>
-
-1️⃣ <b>22:30</b> | İNP (Championship) | <b>Hull City - Leeds United</b>
-• <b>Tercih:</b> Maç Sonu 2 (Leeds United)
-• <b>Oran:</b> <code>1.69</code> (MBS: 1)
-
-📈 <b>Toplam Oran:</b> <code>1.69</code>
-💰 <b>Yatırılan Tutar:</b> 300 TL
-🎯 <b>Tahmini Getiri:</b> 507.00 TL
-📝 <i>KGA Notu: Zirve yarışındaki Leeds United'ın hücum geçiş frekansı ve xG üstünlüğü, deplasmanda oyun kurulumu zayıf Hull City karşısında net favori profilini koruyor.</i>
+⚡ <b>2. KUPON: 360° BÜYÜK MAÇ & HANDİKAP RADARI</b>
+🏟️ <b>Maç:</b> FULHAM - ARSENAL (İNP - 22:30C) [MBS 1 - TEK MAÇ OYNANABİLİR]
+🎯 <b>Öneri:</b> Handikaplı Maç Sonucu <b>H2 (2.03)</b> (Net Galibiyet / En Az 2 Fark)
+🔍 <i>Teşhis:</i> Favori takımın kalite farkı ve tempolu hücum gücü ile handikap barajını aşması bekleniyor.
+💰 <b>Yatırım Payı (%30):</b> <b>300 TL</b> (Değerli Çarpan Hedefi)
 
 ━━━━━━━━━━━━━━━━━━━━
 
-💎 <b>3. KUPON: YÜKSEK TEMPO DEĞER FIRSATI</b>
-<i>(Kasa Payı: %20 — 200 TL | Açık Alan & Karşılıklı Gol Kombini)</i>
-<b>Lig Notu:</b> Bültende Hollanda ligi bulunmadığından, Tier 1 tempo ve açık hat parametrelerini karşılayan Avustralya A-League değerlendirilmiştir.
-
-1️⃣ <b>11:40</b> | AVUSA | <b>Brisbane Roar - Perth Glory</b>
-• <b>Tercih:</b> Karşılıklı Gol Var (KG Var)
-• <b>Oran:</b> <code>1.50</code> (MBS: 1)
-
-2️⃣ <b>11:45</b> | AVUSA | <b>Melbourne Victory - Wellington Phoenix</b>
-• <b>Tercih:</b> Karşılıklı Gol Var (KG Var)
-• <b>Oran:</b> <code>1.49</code> (MBS: 1)
-
-📈 <b>Toplam Oran:</b> <code>2.24</code>
-💰 <b>Yatırılan Tutar:</b> 200 TL
-🎯 <b>Tahmini Getiri:</b> 447.00 TL
-📝 <i>KGA Notu: Her iki mücadele de geçiş savunması zayıf, geniş alan bırakan ve yüksek şut hacmine sahip iki A-League eşleşmesidir.</i>
+💎 <b>3. KUPON: SÜRPRİZ DEĞER & FIRSAT AVCISI</b>
+🏟️ <b>Maç:</b> WYDAD TEMARA - R CASABLANCA (FAS - 19:00C)
+🎯 <b>Öneri:</b> KG Var (<b></b>) veya 2.5 Üst (<b></b>)
+💰 <b>Yatırım Payı (%20):</b> <b>200 TL</b> (Ekstra Getiri)
 
 ━━━━━━━━━━━━━━━━━━━━
-⚠️ <b>Disiplin Hatırlatması:</b> Kasa yönetimi Manifesto kurallarına göre %50 / %30 / %20 dağıtımıyla sabit tutulmalıdır. Bol şanslar!
+🛡️ <b>MBS & İDDAA GÜVENCESİ:</b> Bültendeki maçların MBS şartları tam olarak gözetilmiştir. Tek maça kasanın %50'sini basma riski kaldırılmıştır.
 
 ━━━━━━━━━━━━━━━━━━━━
 💰 <b>KGA 100X OTONOM KASA & BİLEŞİK BÜYÜME RAPORU</b>
