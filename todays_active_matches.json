@@ -1,1 +1,23 @@
-[]
+[
+  {
+    "home": "BRİSBANE ROAR",
+    "away": "PERTH GLORY 1",
+    "tag": "🏰 Ana Kale (MBS 1)",
+    "target": "3.5 Alt (1,28)",
+    "saat": "11:40C"
+  },
+  {
+    "home": "MELBOURNE VİCTORY",
+    "away": "WELLİNGTON P 1",
+    "tag": "🏰 Ana Kale (MBS 1)",
+    "target": "3.5 Alt (1,26)",
+    "saat": "11:45C"
+  },
+  {
+    "home": "ÜRDÜN U20",
+    "away": "LÜBNAN U20 1",
+    "tag": "🏰 Ana Kale (MBS 2)",
+    "target": "3.5 Alt (1,23)",
+    "saat": "12:00C"
+  }
+]

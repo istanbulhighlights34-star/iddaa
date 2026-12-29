@@ -1,32 +1,70 @@
-📊 <b>KİNETİK GOL ALGORİTMASI 3.0 (KGA) BÜLTEN RAPORU</b>
-📅 <b>Tarih:</b> 28.12.2026 | Pazartesi
-🕒 <b>Algoritma Durumu:</b> Aktif / Filtreleme Tamamlandı
-━━━━━━━━━━━━━━━━━━━━
-
-⚠️ <b>GÜNLÜK BÜLTEN DENETİM ÖZETİ:</b>
-Bugünkü resmi İddaa bülteninde KGA 3.0 filtrelerine (Kara Liste, xG stabilitesi, tempo ve lig matrisi) takılmadan onay alan <b>güvenli aday maç bulunamamıştır</b> (Aday Listesi: 0). 
-
-KGA Manifestosu gereğince; <i>"Sermaye yönetiminde en büyük kazanç, kriter dışı günlerde kasayı korumaktır."</i> İlkesi doğrultusunda disiplinden ödün verilmemiştir.
+📊 <b>KİNETİK GOL ALGORİTMASI 3.0 (KGA) GÜNLÜK BÜLTEN RAPORU</b>
+📅 <b>Tarih:</b> 29.12.2026 Salı
+🕒 <b>Algoritma Durumu:</b> Aktif / Canlı Denetim Devrede
 
 ━━━━━━━━━━━━━━━━━━━━
-🏰 <b>1. KUPON: "ANA KALE" (3.5 ALT GÜVENCE KOMBİNİ)</b>
-💰 <b>Bütçe:</b> Kasanın %50'si (500 TL)
-• <b>Durum:</b> 🛑 <b>PAS GEÇİLDİ / KASA KORUNDU</b>
-• <i>Gerekçe:</i> 3.5 Alt baremine ve MBS kurallarına tam uyum sağlayan risksiz 3 maç havuzu oluşmamıştır. Zorlama maç eklenmemiştir.
-━━━━━━━━━━━━━━━━━━━━
-⚡ <b>2. KUPON: 360° BÜYÜK MAÇ & HANDİKAP RADARI</b>
-💰 <b>Bütçe:</b> Kasanın %30'u (300 TL)
-• <b>Durum:</b> 🛑 <b>PAS GEÇİLDİ / KASA KORUNDU</b>
-• <i>Gerekçe:</i> Yüksek güvenilirlikte HMS / Net MS fırsatı sunan MBS 1 büyük maç radara girmemiştir.
-━━━━━━━━━━━━━━━━━━━━
-💎 <b>3. KUPON: HOLLANDA & DEĞER FIRSATI</b>
-💰 <b>Bütçe:</b> Kasanın %20'si (200 TL)
-• <b>Durum:</b> 🛑 <b>PAS GEÇİLDİ / KASA KORUNDU</b>
-• <i>Gerekçe:</i> Tier 1 tempo liglerinde (Eredivisie / Eerste Divisie vb.) takvimsel olarak uygun aksiyon maçı bulunmamaktadır.
+🛡️ <b>KGA GÜVENLİK VE KARA LİSTE DENETİMİ</b>
+⛔ <b>Otomatik Elenen Takım/Maç:</b>
+• 22:45 İNCH | Burnley - Lincoln City <i>(Gerekçe: Pragmatik 1-0 Kurgusu / Aşırı Katı Blok - Kara Liste)</i>
+⭐ <b>Tier 1 & Standart İnceleme:</b> Kalan bülten taranmış, MBS ve tempo metriklerine göre filtreleme tamamlanmıştır.
 ━━━━━━━━━━━━━━━━━━━━
 
-🛡️ <b>KGA KASA DİSİPLİNİ BİLGİLENDİRMESİ:</b>
-Kasanız <b>%100 koruma altında</b> tutulmaktadır. Yarınki bülten taramalarında KGA 3.0 sinyalleri yakalandığında rapor anlık olarak paylaşılacaktır.
+🏰 <b>1. KUPON: "ANA KALE" GÜVENCE KOMBİNİ</b>
+<i>(Kasa Payı: %50 — 500 TL | Hedef: Defansif Denge & Kasa Büyütme)</i>
+<b>Kural Denetimi:</b> 3 Maç, MBS Uyumlu, 3.5 Alt Oran Bandı [1.20 - 1.35]
+
+1️⃣ <b>12:00</b> | U20H | <b>Ürdün U20 - Lübnan U20</b>
+• <b>Tercih:</b> 3.5 Alt
+• <b>Oran:</b> <code>1.23</code> (MBS: 2)
+
+2️⃣ <b>15:55</b> | BAE | <b>Sharjah FC - Al-Nasr Dubai SC</b>
+• <b>Tercih:</b> 3.5 Alt
+• <b>Oran:</b> <code>1.23</code> (MBS: 2)
+
+3️⃣ <b>18:45</b> | BAE | <b>Al Jazira - FC Baniyas</b>
+• <b>Tercih:</b> 3.5 Alt
+• <b>Oran:</b> <code>1.28</code> (MBS: 2)
+
+📈 <b>Toplam Oran:</b> <code>1.94</code>
+💰 <b>Yatırılan Tutar:</b> 500 TL
+🎯 <b>Tahmini Getiri:</b> 968.10 TL
+📝 <i>KGA Notu: Üç karşılaşma da kontrollü oyun yapısı ve düşük bitiricilik hacmi parametreleriyle 4 gol barajının altında kalmaya en elverişli profildedir.</i>
+
+━━━━━━━━━━━━━━━━━━━━
+
+⚡ <b>2. KUPON: 360° BÜYÜK MAÇ RADARI</b>
+<i>(Kasa Payı: %30 — 300 TL | Tek Maç MBS 1 Değerleme)</i>
+
+1️⃣ <b>22:30</b> | İNP (Championship) | <b>Hull City - Leeds United</b>
+• <b>Tercih:</b> Maç Sonu 2 (Leeds United)
+• <b>Oran:</b> <code>1.69</code> (MBS: 1)
+
+📈 <b>Toplam Oran:</b> <code>1.69</code>
+💰 <b>Yatırılan Tutar:</b> 300 TL
+🎯 <b>Tahmini Getiri:</b> 507.00 TL
+📝 <i>KGA Notu: Zirve yarışındaki Leeds United'ın hücum geçiş frekansı ve xG üstünlüğü, deplasmanda oyun kurulumu zayıf Hull City karşısında net favori profilini koruyor.</i>
+
+━━━━━━━━━━━━━━━━━━━━
+
+💎 <b>3. KUPON: YÜKSEK TEMPO DEĞER FIRSATI</b>
+<i>(Kasa Payı: %20 — 200 TL | Açık Alan & Karşılıklı Gol Kombini)</i>
+<b>Lig Notu:</b> Bültende Hollanda ligi bulunmadığından, Tier 1 tempo ve açık hat parametrelerini karşılayan Avustralya A-League değerlendirilmiştir.
+
+1️⃣ <b>11:40</b> | AVUSA | <b>Brisbane Roar - Perth Glory</b>
+• <b>Tercih:</b> Karşılıklı Gol Var (KG Var)
+• <b>Oran:</b> <code>1.50</code> (MBS: 1)
+
+2️⃣ <b>11:45</b> | AVUSA | <b>Melbourne Victory - Wellington Phoenix</b>
+• <b>Tercih:</b> Karşılıklı Gol Var (KG Var)
+• <b>Oran:</b> <code>1.49</code> (MBS: 1)
+
+📈 <b>Toplam Oran:</b> <code>2.24</code>
+💰 <b>Yatırılan Tutar:</b> 200 TL
+🎯 <b>Tahmini Getiri:</b> 447.00 TL
+📝 <i>KGA Notu: Her iki mücadele de geçiş savunması zayıf, geniş alan bırakan ve yüksek şut hacmine sahip iki A-League eşleşmesidir.</i>
+
+━━━━━━━━━━━━━━━━━━━━
+⚠️ <b>Disiplin Hatırlatması:</b> Kasa yönetimi Manifesto kurallarına göre %50 / %30 / %20 dağıtımıyla sabit tutulmalıdır. Bol şanslar!
 
 ━━━━━━━━━━━━━━━━━━━━
 💰 <b>KGA 100X OTONOM KASA & BİLEŞİK BÜYÜME RAPORU</b>
