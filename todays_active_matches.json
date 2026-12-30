@@ -1,23 +1,23 @@
 [
   {
-    "home": "AL JAZİRA (UAE)",
-    "away": "FC BANİYAS 1",
-    "tag": "🏰 Ana Kale (MBS 2)",
-    "target": "3.5 Alt (1,28)",
-    "saat": "18:45C"
-  },
-  {
-    "home": "BENFİCA B",
-    "away": "SPORTİNG LİSBON B 1",
-    "tag": "🏰 Ana Kale (MBS 3)",
-    "target": "3.5 Alt (1,25)",
-    "saat": "21:00C"
-  },
-  {
-    "home": "TOTTENHAM",
-    "away": "BRİGHTON",
+    "home": "AL KHLOOD",
+    "away": "AL HAZEM FC 1",
     "tag": "🏰 Ana Kale (MBS 1)",
-    "target": "3.5 Alt (1,25)",
-    "saat": "22:30C"
+    "target": "3.5 Alt (1,28)",
+    "saat": "18:10C"
+  },
+  {
+    "home": "AL ITTİHAD",
+    "away": "AL TAAWOUN FC 1",
+    "tag": "🏰 Ana Kale (MBS 1)",
+    "target": "3.5 Alt (1,33)",
+    "saat": "20:00C"
+  },
+  {
+    "home": "ABERDEEN",
+    "away": "MOTHERWELL 1",
+    "tag": "🏰 Ana Kale (MBS 2)",
+    "target": "3.5 Alt (1,29)",
+    "saat": "22:45C"
   }
 ]
