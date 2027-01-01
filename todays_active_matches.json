@@ -1,1 +1,23 @@
-[]
+[
+  {
+    "home": "CRACOVİA",
+    "away": "1 MOTOR LUBLİN",
+    "tag": "🏰 Ana Kale (MBS 2)",
+    "target": "3.5 Alt (1,32)",
+    "saat": "20:00C"
+  },
+  {
+    "home": "ESENLER EROKSPOR",
+    "away": "1 ANKARA KEÇİÖRENGÜCÜ",
+    "tag": "🏰 Ana Kale (MBS 1)",
+    "target": "3.5 Alt (1,29)",
+    "saat": "20:00C"
+  },
+  {
+    "home": "SV AUSTRİA SALZBURG",
+    "away": "SKU AMSTETTEN",
+    "tag": "🏰 Ana Kale (MBS 3)",
+    "target": "3.5 Alt (1,32)",
+    "saat": "20:30C"
+  }
+]
